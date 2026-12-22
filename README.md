@@ -1,0 +1,3 @@
+# Deepseek Cli
+
+Windows reference.
